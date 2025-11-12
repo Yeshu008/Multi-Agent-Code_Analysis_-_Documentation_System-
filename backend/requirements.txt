@@ -1,0 +1,14 @@
+pi
+uvicorn[standard]
+sqlmodel
+aiosqlite
+httpx
+python-multipart
+python-jose
+bcrypt==4.0.0
+passlib[bcrypt]
+aiofiles
+sqlalchemy[asyncio]
+pydantic
+fastapi
+pydantic-settings

@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+streamlit
+sqlalchemy
+asyncpg
+openai
+pgvector
+pyppeteer
